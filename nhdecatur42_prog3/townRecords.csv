@@ -1,0 +1,201 @@
+RecordID,Location,RecordType,Description,Importance
+1,House,Journal,A journal says the town became unusually quiet after sunset.,Low
+2,House,Letter,A letter asks that the brass key be kept away from the chapel.,High
+3,House,Newspaper,A floor plan shows an unexplained space beside the study.,Medium
+4,House,Town Report,A diary describes footsteps in a room that had been locked for years.,Low
+5,House,Inventory,A journal says the town became unusually quiet after sunset. A later note says the detail was never entered into the official town history.,High
+6,House,Diary,A letter asks that the brass key be kept away from the chapel. The record is dated shortly before the residents disappeared.,Medium
+7,House,Research Note,A floor plan shows an unexplained space beside the study. A margin note connects this account to another building in town.,Low
+8,House,Witness Statement,A diary describes footsteps in a room that had been locked for years. The writer asks that the information be kept from the town council.,High
+9,House,Journal,A journal says the town became unusually quiet after sunset. A copied version of this record was found in the archive.,Medium
+10,House,Letter,A letter asks that the brass key be kept away from the chapel. A later note says the detail was never entered into the official town history.,Low
+11,House,Newspaper,A floor plan shows an unexplained space beside the study. The record is dated shortly before the residents disappeared.,High
+12,House,Town Report,A diary describes footsteps in a room that had been locked for years. A margin note connects this account to another building in town.,Medium
+13,House,Inventory,A journal says the town became unusually quiet after sunset. The writer asks that the information be kept from the town council.,Low
+14,House,Diary,A letter asks that the brass key be kept away from the chapel. A copied version of this record was found in the archive.,High
+15,House,Research Note,A floor plan shows an unexplained space beside the study. A later note says the detail was never entered into the official town history.,Medium
+16,House,Witness Statement,A diary describes footsteps in a room that had been locked for years. The record is dated shortly before the residents disappeared.,Low
+17,House,Journal,A journal says the town became unusually quiet after sunset. A margin note connects this account to another building in town.,High
+18,House,Letter,A letter asks that the brass key be kept away from the chapel. The writer asks that the information be kept from the town council.,Medium
+19,House,Newspaper,A floor plan shows an unexplained space beside the study. A copied version of this record was found in the archive.,Low
+20,House,Town Report,A diary describes footsteps in a room that had been locked for years. A later note says the detail was never entered into the official town history.,High
+21,House,Inventory,A journal says the town became unusually quiet after sunset. The record is dated shortly before the residents disappeared.,Medium
+22,House,Diary,A letter asks that the brass key be kept away from the chapel. A margin note connects this account to another building in town.,Low
+23,House,Research Note,A floor plan shows an unexplained space beside the study. The writer asks that the information be kept from the town council.,High
+24,House,Witness Statement,A diary describes footsteps in a room that had been locked for years. A copied version of this record was found in the archive.,Medium
+25,House,Journal,A journal says the town became unusually quiet after sunset. A later note says the detail was never entered into the official town history.,Low
+26,Armory,Letter,A watchman records that an axe was borrowed before the library closed.,Medium
+27,Armory,Newspaper,The equipment ledger contains a page with the borrower's name missing.,Low
+28,Armory,Town Report,A sketch shows a service route leading toward the library.,High
+29,Armory,Inventory,A guard reports movement near the archive wall.,Medium
+30,Armory,Diary,A watchman records that an axe was borrowed before the library closed. A later note says the detail was never entered into the official town history.,Low
+31,Armory,Research Note,The equipment ledger contains a page with the borrower's name missing. The record is dated shortly before the residents disappeared.,High
+32,Armory,Witness Statement,A sketch shows a service route leading toward the library. A margin note connects this account to another building in town.,Medium
+33,Armory,Journal,A guard reports movement near the archive wall. The writer asks that the information be kept from the town council.,Low
+34,Armory,Letter,A watchman records that an axe was borrowed before the library closed. A copied version of this record was found in the archive.,High
+35,Armory,Newspaper,The equipment ledger contains a page with the borrower's name missing. A later note says the detail was never entered into the official town history.,Medium
+36,Armory,Town Report,A sketch shows a service route leading toward the library. The record is dated shortly before the residents disappeared.,Low
+37,Armory,Inventory,A guard reports movement near the archive wall. A margin note connects this account to another building in town.,High
+38,Armory,Diary,A watchman records that an axe was borrowed before the library closed. The writer asks that the information be kept from the town council.,Medium
+39,Armory,Research Note,The equipment ledger contains a page with the borrower's name missing. A copied version of this record was found in the archive.,Low
+40,Armory,Witness Statement,A sketch shows a service route leading toward the library. A later note says the detail was never entered into the official town history.,High
+41,Armory,Journal,A guard reports movement near the archive wall. The record is dated shortly before the residents disappeared.,Medium
+42,Armory,Letter,A watchman records that an axe was borrowed before the library closed. A margin note connects this account to another building in town.,Low
+43,Armory,Newspaper,The equipment ledger contains a page with the borrower's name missing. The writer asks that the information be kept from the town council.,High
+44,Armory,Town Report,A sketch shows a service route leading toward the library. A copied version of this record was found in the archive.,Medium
+45,Armory,Inventory,A guard reports movement near the archive wall. A later note says the detail was never entered into the official town history.,Low
+46,Armory,Diary,A watchman records that an axe was borrowed before the library closed. The record is dated shortly before the residents disappeared.,High
+47,Armory,Research Note,The equipment ledger contains a page with the borrower's name missing. A margin note connects this account to another building in town.,Medium
+48,Armory,Witness Statement,A sketch shows a service route leading toward the library. The writer asks that the information be kept from the town council.,Low
+49,Armory,Journal,A guard reports movement near the archive wall. A copied version of this record was found in the archive.,High
+50,Armory,Letter,A watchman records that an axe was borrowed before the library closed. A later note says the detail was never entered into the official town history.,Medium
+51,Fountain,Newspaper,A note beside the fountain says to look toward the chapel for answers.,High
+52,Fountain,Town Report,Symbols carved into the stone resemble marks in the chapel windows.,Medium
+53,Fountain,Inventory,A repair report says the fountain stopped flowing during the final week.,Low
+54,Fountain,Diary,A witness remembers a meeting at the fountain before the town emptied.,High
+55,Fountain,Research Note,A note beside the fountain says to look toward the chapel for answers. A later note says the detail was never entered into the official town history.,Medium
+56,Fountain,Witness Statement,Symbols carved into the stone resemble marks in the chapel windows. The record is dated shortly before the residents disappeared.,Low
+57,Fountain,Journal,A repair report says the fountain stopped flowing during the final week. A margin note connects this account to another building in town.,High
+58,Fountain,Letter,A witness remembers a meeting at the fountain before the town emptied. The writer asks that the information be kept from the town council.,Medium
+59,Fountain,Newspaper,A note beside the fountain says to look toward the chapel for answers. A copied version of this record was found in the archive.,Low
+60,Fountain,Town Report,Symbols carved into the stone resemble marks in the chapel windows. A later note says the detail was never entered into the official town history.,High
+61,Fountain,Inventory,A repair report says the fountain stopped flowing during the final week. The record is dated shortly before the residents disappeared.,Medium
+62,Fountain,Diary,A witness remembers a meeting at the fountain before the town emptied. A margin note connects this account to another building in town.,Low
+63,Fountain,Research Note,A note beside the fountain says to look toward the chapel for answers. The writer asks that the information be kept from the town council.,High
+64,Fountain,Witness Statement,Symbols carved into the stone resemble marks in the chapel windows. A copied version of this record was found in the archive.,Medium
+65,Fountain,Journal,A repair report says the fountain stopped flowing during the final week. A later note says the detail was never entered into the official town history.,Low
+66,Fountain,Letter,A witness remembers a meeting at the fountain before the town emptied. The record is dated shortly before the residents disappeared.,High
+67,Fountain,Newspaper,A note beside the fountain says to look toward the chapel for answers. A margin note connects this account to another building in town.,Medium
+68,Fountain,Town Report,Symbols carved into the stone resemble marks in the chapel windows. The writer asks that the information be kept from the town council.,Low
+69,Fountain,Inventory,A repair report says the fountain stopped flowing during the final week. A copied version of this record was found in the archive.,High
+70,Fountain,Diary,A witness remembers a meeting at the fountain before the town emptied. A later note says the detail was never entered into the official town history.,Medium
+71,Fountain,Research Note,A note beside the fountain says to look toward the chapel for answers. The record is dated shortly before the residents disappeared.,Low
+72,Fountain,Witness Statement,Symbols carved into the stone resemble marks in the chapel windows. A margin note connects this account to another building in town.,High
+73,Fountain,Journal,A repair report says the fountain stopped flowing during the final week. The writer asks that the information be kept from the town council.,Medium
+74,Fountain,Letter,A witness remembers a meeting at the fountain before the town emptied. A copied version of this record was found in the archive.,Low
+75,Fountain,Newspaper,A note beside the fountain says to look toward the chapel for answers. A later note says the detail was never entered into the official town history.,High
+76,Chapel,Town Report,A caretaker's note says the combination can be found in the house records.,Low
+77,Chapel,Inventory,The chapel register mentions a four-digit combination without recording it.,High
+78,Chapel,Diary,A floor plan shows a narrow stairway behind the reading platform.,Medium
+79,Chapel,Research Note,A witness says the library door opened after the chapel puzzle was solved.,Low
+80,Chapel,Witness Statement,A caretaker's note says the combination can be found in the house records. A later note says the detail was never entered into the official town history.,High
+81,Chapel,Journal,The chapel register mentions a four-digit combination without recording it. The record is dated shortly before the residents disappeared.,Medium
+82,Chapel,Letter,A floor plan shows a narrow stairway behind the reading platform. A margin note connects this account to another building in town.,Low
+83,Chapel,Newspaper,A witness says the library door opened after the chapel puzzle was solved. The writer asks that the information be kept from the town council.,High
+84,Chapel,Town Report,A caretaker's note says the combination can be found in the house records. A copied version of this record was found in the archive.,Medium
+85,Chapel,Inventory,The chapel register mentions a four-digit combination without recording it. A later note says the detail was never entered into the official town history.,Low
+86,Chapel,Diary,A floor plan shows a narrow stairway behind the reading platform. The record is dated shortly before the residents disappeared.,High
+87,Chapel,Research Note,A witness says the library door opened after the chapel puzzle was solved. A margin note connects this account to another building in town.,Medium
+88,Chapel,Witness Statement,A caretaker's note says the combination can be found in the house records. The writer asks that the information be kept from the town council.,Low
+89,Chapel,Journal,The chapel register mentions a four-digit combination without recording it. A copied version of this record was found in the archive.,High
+90,Chapel,Letter,A floor plan shows a narrow stairway behind the reading platform. A later note says the detail was never entered into the official town history.,Medium
+91,Chapel,Newspaper,A witness says the library door opened after the chapel puzzle was solved. The record is dated shortly before the residents disappeared.,Low
+92,Chapel,Town Report,A caretaker's note says the combination can be found in the house records. A margin note connects this account to another building in town.,High
+93,Chapel,Inventory,The chapel register mentions a four-digit combination without recording it. The writer asks that the information be kept from the town council.,Medium
+94,Chapel,Diary,A floor plan shows a narrow stairway behind the reading platform. A copied version of this record was found in the archive.,Low
+95,Chapel,Research Note,A witness says the library door opened after the chapel puzzle was solved. A later note says the detail was never entered into the official town history.,High
+96,Chapel,Witness Statement,A caretaker's note says the combination can be found in the house records. The record is dated shortly before the residents disappeared.,Medium
+97,Chapel,Journal,The chapel register mentions a four-digit combination without recording it. A margin note connects this account to another building in town.,Low
+98,Chapel,Letter,A floor plan shows a narrow stairway behind the reading platform. The writer asks that the information be kept from the town council.,High
+99,Chapel,Newspaper,A witness says the library door opened after the chapel puzzle was solved. A copied version of this record was found in the archive.,Medium
+100,Chapel,Town Report,A caretaker's note says the combination can be found in the house records. A later note says the detail was never entered into the official town history.,Low
+101,Library,Inventory,A librarian describes an old book about villagers awaiting their king.,Medium
+102,Library,Diary,A diagram shows that one bookshelf is not attached to the wall.,Low
+103,Library,Research Note,A journal says the book's final page refers to a path beyond the crossroads.,High
+104,Library,Witness Statement,A caretaker remembers moving a heavy object with help from the armory.,Medium
+105,Library,Journal,A librarian describes an old book about villagers awaiting their king. A later note says the detail was never entered into the official town history.,Low
+106,Library,Letter,A diagram shows that one bookshelf is not attached to the wall. The record is dated shortly before the residents disappeared.,High
+107,Library,Newspaper,A journal says the book's final page refers to a path beyond the crossroads. A margin note connects this account to another building in town.,Medium
+108,Library,Town Report,A caretaker remembers moving a heavy object with help from the armory. The writer asks that the information be kept from the town council.,Low
+109,Library,Inventory,A librarian describes an old book about villagers awaiting their king. A copied version of this record was found in the archive.,High
+110,Library,Diary,A diagram shows that one bookshelf is not attached to the wall. A later note says the detail was never entered into the official town history.,Medium
+111,Library,Research Note,A journal says the book's final page refers to a path beyond the crossroads. The record is dated shortly before the residents disappeared.,Low
+112,Library,Witness Statement,A caretaker remembers moving a heavy object with help from the armory. A margin note connects this account to another building in town.,High
+113,Library,Journal,A librarian describes an old book about villagers awaiting their king. The writer asks that the information be kept from the town council.,Medium
+114,Library,Letter,A diagram shows that one bookshelf is not attached to the wall. A copied version of this record was found in the archive.,Low
+115,Library,Newspaper,A journal says the book's final page refers to a path beyond the crossroads. A later note says the detail was never entered into the official town history.,High
+116,Library,Town Report,A caretaker remembers moving a heavy object with help from the armory. The record is dated shortly before the residents disappeared.,Medium
+117,Library,Inventory,A librarian describes an old book about villagers awaiting their king. A margin note connects this account to another building in town.,Low
+118,Library,Diary,A diagram shows that one bookshelf is not attached to the wall. The writer asks that the information be kept from the town council.,High
+119,Library,Research Note,A journal says the book's final page refers to a path beyond the crossroads. A copied version of this record was found in the archive.,Medium
+120,Library,Witness Statement,A caretaker remembers moving a heavy object with help from the armory. A later note says the detail was never entered into the official town history.,Low
+121,Library,Journal,A librarian describes an old book about villagers awaiting their king. The record is dated shortly before the residents disappeared.,High
+122,Library,Letter,A diagram shows that one bookshelf is not attached to the wall. A margin note connects this account to another building in town.,Medium
+123,Library,Newspaper,A journal says the book's final page refers to a path beyond the crossroads. The writer asks that the information be kept from the town council.,Low
+124,Library,Town Report,A caretaker remembers moving a heavy object with help from the armory. A copied version of this record was found in the archive.,High
+125,Library,Inventory,A librarian describes an old book about villagers awaiting their king. A later note says the detail was never entered into the official town history.,Medium
+126,Town Square,Diary,A newspaper says the annual festival was cancelled without explanation.,High
+127,Town Square,Research Note,A street map marks a forgotten lane leading toward the archive.,Medium
+128,Town Square,Witness Statement,A witness remembers hearing the same phrase repeated by several villagers.,Low
+129,Town Square,Journal,A festival program includes a location missing from the town map.,High
+130,Town Square,Letter,A newspaper says the annual festival was cancelled without explanation. A later note says the detail was never entered into the official town history.,Medium
+131,Town Square,Newspaper,A street map marks a forgotten lane leading toward the archive. The record is dated shortly before the residents disappeared.,Low
+132,Town Square,Town Report,A witness remembers hearing the same phrase repeated by several villagers. A margin note connects this account to another building in town.,High
+133,Town Square,Inventory,A festival program includes a location missing from the town map. The writer asks that the information be kept from the town council.,Medium
+134,Town Square,Diary,A newspaper says the annual festival was cancelled without explanation. A copied version of this record was found in the archive.,Low
+135,Town Square,Research Note,A street map marks a forgotten lane leading toward the archive. A later note says the detail was never entered into the official town history.,High
+136,Town Square,Witness Statement,A witness remembers hearing the same phrase repeated by several villagers. The record is dated shortly before the residents disappeared.,Medium
+137,Town Square,Journal,A festival program includes a location missing from the town map. A margin note connects this account to another building in town.,Low
+138,Town Square,Letter,A newspaper says the annual festival was cancelled without explanation. The writer asks that the information be kept from the town council.,High
+139,Town Square,Newspaper,A street map marks a forgotten lane leading toward the archive. A copied version of this record was found in the archive.,Medium
+140,Town Square,Town Report,A witness remembers hearing the same phrase repeated by several villagers. A later note says the detail was never entered into the official town history.,Low
+141,Town Square,Inventory,A festival program includes a location missing from the town map. The record is dated shortly before the residents disappeared.,High
+142,Town Square,Diary,A newspaper says the annual festival was cancelled without explanation. A margin note connects this account to another building in town.,Medium
+143,Town Square,Research Note,A street map marks a forgotten lane leading toward the archive. The writer asks that the information be kept from the town council.,Low
+144,Town Square,Witness Statement,A witness remembers hearing the same phrase repeated by several villagers. A copied version of this record was found in the archive.,High
+145,Town Square,Journal,A festival program includes a location missing from the town map. A later note says the detail was never entered into the official town history.,Medium
+146,Town Square,Letter,A newspaper says the annual festival was cancelled without explanation. The record is dated shortly before the residents disappeared.,Low
+147,Town Square,Newspaper,A street map marks a forgotten lane leading toward the archive. A margin note connects this account to another building in town.,High
+148,Town Square,Town Report,A witness remembers hearing the same phrase repeated by several villagers. The writer asks that the information be kept from the town council.,Medium
+149,Town Square,Inventory,A festival program includes a location missing from the town map. A copied version of this record was found in the archive.,Low
+150,Town Square,Diary,A newspaper says the annual festival was cancelled without explanation. A later note says the detail was never entered into the official town history.,High
+151,Archive Room,Research Note,An index groups town records by location and date.,Low
+152,Archive Room,Witness Statement,A map shows one route deliberately left unlabeled.,High
+153,Archive Room,Journal,A clerk found a second copy of a record that was meant to be destroyed.,Medium
+154,Archive Room,Letter,The archive inventory lists a locked cabinet near the rear wall.,Low
+155,Archive Room,Newspaper,An index groups town records by location and date. A later note says the detail was never entered into the official town history.,High
+156,Archive Room,Town Report,A map shows one route deliberately left unlabeled. The record is dated shortly before the residents disappeared.,Medium
+157,Archive Room,Inventory,A clerk found a second copy of a record that was meant to be destroyed. A margin note connects this account to another building in town.,Low
+158,Archive Room,Diary,The archive inventory lists a locked cabinet near the rear wall. The writer asks that the information be kept from the town council.,High
+159,Archive Room,Research Note,An index groups town records by location and date. A copied version of this record was found in the archive.,Medium
+160,Archive Room,Witness Statement,A map shows one route deliberately left unlabeled. A later note says the detail was never entered into the official town history.,Low
+161,Archive Room,Journal,A clerk found a second copy of a record that was meant to be destroyed. The record is dated shortly before the residents disappeared.,High
+162,Archive Room,Letter,The archive inventory lists a locked cabinet near the rear wall. A margin note connects this account to another building in town.,Medium
+163,Archive Room,Newspaper,An index groups town records by location and date. The writer asks that the information be kept from the town council.,Low
+164,Archive Room,Town Report,A map shows one route deliberately left unlabeled. A copied version of this record was found in the archive.,High
+165,Archive Room,Inventory,A clerk found a second copy of a record that was meant to be destroyed. A later note says the detail was never entered into the official town history.,Medium
+166,Archive Room,Diary,The archive inventory lists a locked cabinet near the rear wall. The record is dated shortly before the residents disappeared.,Low
+167,Archive Room,Research Note,An index groups town records by location and date. A margin note connects this account to another building in town.,High
+168,Archive Room,Witness Statement,A map shows one route deliberately left unlabeled. The writer asks that the information be kept from the town council.,Medium
+169,Archive Room,Journal,A clerk found a second copy of a record that was meant to be destroyed. A copied version of this record was found in the archive.,Low
+170,Archive Room,Letter,The archive inventory lists a locked cabinet near the rear wall. A later note says the detail was never entered into the official town history.,High
+171,Archive Room,Newspaper,An index groups town records by location and date. The record is dated shortly before the residents disappeared.,Medium
+172,Archive Room,Town Report,A map shows one route deliberately left unlabeled. A margin note connects this account to another building in town.,Low
+173,Archive Room,Inventory,A clerk found a second copy of a record that was meant to be destroyed. The writer asks that the information be kept from the town council.,High
+174,Archive Room,Diary,The archive inventory lists a locked cabinet near the rear wall. A copied version of this record was found in the archive.,Medium
+175,Archive Room,Research Note,An index groups town records by location and date. A later note says the detail was never entered into the official town history.,Low
+176,Hidden Passage,Witness Statement,A builder's sketch shows a passage behind the library wall.,Medium
+177,Hidden Passage,Journal,A witness heard a door close behind the old bookshelf.,Low
+178,Hidden Passage,Letter,A letter says the passage leads toward the edge of town.,High
+179,Hidden Passage,Newspaper,Dust patterns suggest the passage was used more recently than other rooms.,Medium
+180,Hidden Passage,Town Report,A builder's sketch shows a passage behind the library wall. A later note says the detail was never entered into the official town history.,Low
+181,Hidden Passage,Inventory,A witness heard a door close behind the old bookshelf. The record is dated shortly before the residents disappeared.,High
+182,Hidden Passage,Diary,A letter says the passage leads toward the edge of town. A margin note connects this account to another building in town.,Medium
+183,Hidden Passage,Research Note,Dust patterns suggest the passage was used more recently than other rooms. The writer asks that the information be kept from the town council.,Low
+184,Hidden Passage,Witness Statement,A builder's sketch shows a passage behind the library wall. A copied version of this record was found in the archive.,High
+185,Hidden Passage,Journal,A witness heard a door close behind the old bookshelf. A later note says the detail was never entered into the official town history.,Medium
+186,Hidden Passage,Letter,A letter says the passage leads toward the edge of town. The record is dated shortly before the residents disappeared.,Low
+187,Hidden Passage,Newspaper,Dust patterns suggest the passage was used more recently than other rooms. A margin note connects this account to another building in town.,High
+188,Hidden Passage,Town Report,A builder's sketch shows a passage behind the library wall. The writer asks that the information be kept from the town council.,Medium
+189,Hidden Passage,Inventory,A witness heard a door close behind the old bookshelf. A copied version of this record was found in the archive.,Low
+190,Hidden Passage,Diary,A letter says the passage leads toward the edge of town. A later note says the detail was never entered into the official town history.,High
+191,Hidden Passage,Research Note,Dust patterns suggest the passage was used more recently than other rooms. The record is dated shortly before the residents disappeared.,Medium
+192,Hidden Passage,Witness Statement,A builder's sketch shows a passage behind the library wall. A margin note connects this account to another building in town.,Low
+193,Hidden Passage,Journal,A witness heard a door close behind the old bookshelf. The writer asks that the information be kept from the town council.,High
+194,Hidden Passage,Letter,A letter says the passage leads toward the edge of town. A copied version of this record was found in the archive.,Medium
+195,Hidden Passage,Newspaper,Dust patterns suggest the passage was used more recently than other rooms. A later note says the detail was never entered into the official town history.,Low
+196,Hidden Passage,Town Report,A builder's sketch shows a passage behind the library wall. The record is dated shortly before the residents disappeared.,High
+197,Hidden Passage,Inventory,A witness heard a door close behind the old bookshelf. A margin note connects this account to another building in town.,Medium
+198,Hidden Passage,Diary,A letter says the passage leads toward the edge of town. The writer asks that the information be kept from the town council.,Low
+199,Hidden Passage,Research Note,Dust patterns suggest the passage was used more recently than other rooms. A copied version of this record was found in the archive.,High
+200,Hidden Passage,Witness Statement,A builder's sketch shows a passage behind the library wall. A later note says the detail was never entered into the official town history.,Medium
