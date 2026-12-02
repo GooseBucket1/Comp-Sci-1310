@@ -65,7 +65,7 @@ int main (){
 
     vector<records> record;
 
-    if (loadRecords("Data/townRecords.csv", record) == false){
+    if (loadRecords("townRecords.csv", record) == false){
         return 1;
     }
 
@@ -78,8 +78,7 @@ int main (){
     new options will show up. After choosing where you want to go you will get some text and then an option on where you want to go next
     */
 
-    do {
-
+    while(gameRunning && ((startEnd == 'Y') || (startEnd == 'y')));
         cout << "Dear " << user;
         cout << "\n\nRecently I found a town, I know it might not seem like much but this one was different it was in a cave.";
         cout << "\nI know that I could have gone into and explored this town but I'm going to leave that to you. There is something off about";
@@ -90,8 +89,6 @@ int main (){
 
         if ((leaveStay == 'a') || (leaveStay == 'A')){
             theTown();
-            cout << "\n\ta. The house to your left\n\tb. The abandond armory\n\tc. The fountain\n";
-            cin >> userInput;
 
             while (gameRunning){
                 vector<string> options = town.getAdjacent(currentLocation);
@@ -157,9 +154,6 @@ int main (){
             leave();
             gameRunning = false;
         }  
-        
-
-    }while ((startEnd == 'Y') || (startEnd == 'y'));
    
     return 0;
 }
