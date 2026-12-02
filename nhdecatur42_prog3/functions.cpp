@@ -70,11 +70,10 @@ bool chapel(int randKey){
         cout << "\nYou explore the church there are a few religous texts but nothing out of the ordinary. You see a traped door and go to the basement.\n";
         return true;
     }
-    else if (userKey != randKey){
+    else{
         cout << "The code doesn't work. You wonder why, maybe you typed it in wrong or missed something back in the town.";
         return false;
     }
-
 }
 
 /*
@@ -161,19 +160,19 @@ bool library(bool tookAxe){
 
     /// need to check if user has axe and makes sure that the player actually has
     /// the axe
-    if (((userlibChoice == 'y') || (userlibChoice == 'Y')) && tookAxe == true){
+    if ((userlibChoice == 'y') || (userlibChoice == 'Y') && tookAxe == true){
         return true;
     }
-    else if (((userlibChoice == 'y') || (userlibChoice == 'Y')) && tookAxe == false){
+    else if ((userlibChoice == 'y') || (userlibChoice == 'Y') && tookAxe == false){
         cout << "\nYou want to break the the bookshelf down but you can't not until you get somthing to brake it.";
         return false;
     }
-    else if (((userlibChoice == 'n') || (userlibChoice == 'N')) && tookAxe == true){
+    else if ((userlibChoice == 'n') || (userlibChoice == 'N')){
         cout << "\nYou leave maybe there is a reason evrything is so locked up.";
         cout << "\nEnding 2 of 4";
         return false;
     }
-    else if (((userlibChoice == 'n') || (userlibChoice == 'N')) && tookAxe == false){
+    else{
         cout << "\nYou don't have an axe to even try and break the bookshelf, so you leave the town and the secrets it holds.";
         cout << "Ending 2 of 4";
         return false;
@@ -237,13 +236,15 @@ bool menu(bool tookAxe, int randkey, const vector<string>& visitedLocation){
         }else{
             cout << "\nThat is invalid please try again";
         }
-    return returnToGame;
     }
+    return returnToGame;
 }
 
 bool loadRecords(string filename, vector<records>& record){
     ifstream inputFile(filename);
     string line;
+
+    //loadRecords("C:/Users/vexgi/OneDrive/Documents/Comp-Sci-1310/nhdecatur42_prog3/Data/townRecords.csv", record);
 
     if (!inputFile.is_open()){
         cout << "Could not open the file.";

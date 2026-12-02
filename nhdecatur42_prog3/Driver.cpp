@@ -8,18 +8,23 @@
 # include <string>
 # include <iomanip>
 # include <stack>
+# include <vector>
 # include "storyGraph.h"
 # include "game.h"
 
 using namespace std;
 
+char startEnd;
+int randKey = 0;
+bool tookAxe = false;
+
 int main (){
     string user;
     int userInput;
+    char leaveStay;
     bool gameRunning = true;
     string currentLocation = "Town Square";
     stack<string> history;
-
 
     StoryGraph town;
 
@@ -49,13 +54,23 @@ int main (){
     cout << "\n\nWould you like to start: ";
     cin >> startEnd;
 
+    if (startEnd == 'N' || startEnd == 'n'){
+        leave();
+        return 0;
+    }
+
     vector<string> visitedLocation;
     visitedLocation.push_back(currentLocation);
+    
 
     vector<records> record;
+
     if (loadRecords("Data/townRecords.csv", record) == false){
         return 1;
     }
+
+
+        
 
 
     /* 
@@ -71,9 +86,9 @@ int main (){
         cout << "\nthis place. I just can't figure it out. Your a braver person than I so let me know what you find. Good Luck.";
             vector<string> options = town.getAdjacent(currentLocation);
         cout << "\n\nWhere would you like to go? " << "\na: the town\nb: leave\n";
-        cin >> userInput;
+        cin >> leaveStay;
 
-        if ((userInput == 'a') || (userInput == 'A')){
+        if ((leaveStay == 'a') || (leaveStay == 'A')){
             theTown();
             cout << "\n\ta. The house to your left\n\tb. The abandond armory\n\tc. The fountain\n";
             cin >> userInput;
@@ -110,6 +125,7 @@ int main (){
                 else if (userInput >= 1 && userInput <= options.size()){
                     history.push(currentLocation);
                     currentLocation = options[userInput - 1];
+
                     visitedLocation.push_back(currentLocation);
                     displayRecords(currentLocation, record);
 
@@ -126,6 +142,10 @@ int main (){
                     }else if (currentLocation == "Crossroads"){
                         theCrossroads();
                         gameRunning = false;
+                    }else if (currentLocation == "Hidden Passage"){
+                        hiddenPassage();
+                    }else if (currentLocation == "Archive"){
+                        archive();
                     }
                 }
                 else{
@@ -133,7 +153,7 @@ int main (){
                 }
             }
 
-        }else if ((userInput == 'b') || (userInput == 'B')){
+        }else if ((leaveStay == 'b') || (leaveStay == 'B')){
             leave();
             gameRunning = false;
         }  

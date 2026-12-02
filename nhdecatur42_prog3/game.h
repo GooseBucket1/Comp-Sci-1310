@@ -1,3 +1,6 @@
+#ifndef GAME_H
+#define GAME_H
+
 # include <iostream>
 # include <string>
 # include <vector>
@@ -17,15 +20,15 @@ bool loadRecords(string filename, vector<records>& record);
 void displayRecords(string location, const vector<records>& record);
 
 
-char startEnd;
+extern char startEnd;
 
 int house();
-int randKey; /// global variable
+extern int randKey;
 
 bool chapel(int);
 
 void armory();
-bool tookAxe = false; /// global variable
+extern bool tookAxe; 
 
 void fountain();
 
@@ -39,4 +42,10 @@ void theCrossroads();
 
 bool library(bool);
 
-bool menu(bool tookAxe, int randkey, const vector<string>& visitedLocation);
+bool menu(bool tookAxe, int randKey, const vector<string>& visitedLocation);
+
+void hiddenPassage();
+
+void archive();
+
+#endif
