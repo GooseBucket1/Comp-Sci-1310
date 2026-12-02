@@ -5,6 +5,8 @@
 # include <iomanip>
 # include <chrono>
 # include <thread>
+# include <fstream>
+# include <sstream>
 # include "game.h"
 
 using namespace std;
@@ -58,7 +60,7 @@ int house(){
 /*
 The chaple requiers a key in order to get into this section you can't go further without it
 */
-bool chaple(int randKey){
+bool chapel(int randKey){
     int userKey;
     cout << "\n\nYou start heading over to the chapple the lights from the town start to faid and the lantern in your hand is your only source of light as you enter the chapple you look around ";
     cout << "\nIt's dishevaled like the other houses but there is a traped door on the ground it needs a code.";
@@ -157,39 +159,53 @@ bool library(bool tookAxe){
     cout << "\n\nWould you like to take the axe to it yes(y) or no(n)";
     cin >> userlibChoice;
 
-    /// need to check if user has axe
-    if ((userlibChoice == 'y') || (userlibChoice == 'Y') && tookAxe == true){
+    /// need to check if user has axe and makes sure that the player actually has
+    /// the axe
+    if (((userlibChoice == 'y') || (userlibChoice == 'Y')) && tookAxe == true){
         return true;
     }
-    else if ((userlibChoice == 'y') || (userlibChoice == 'Y') && tookAxe == false){
+    else if (((userlibChoice == 'y') || (userlibChoice == 'Y')) && tookAxe == false){
         cout << "\nYou want to break the the bookshelf down but you can't not until you get somthing to brake it.";
         return false;
     }
-    else if ((userlibChoice == 'n') || (userlibChoice == 'N') && tookAxe == true){
+    else if (((userlibChoice == 'n') || (userlibChoice == 'N')) && tookAxe == true){
         cout << "\nYou leave maybe there is a reason evrything is so locked up.";
         cout << "\nEnding 2 of 4";
+        return false;
     }
-    else if ((userlibChoice == 'n') || (userlibChoice == 'N') && tookAxe == false){
+    else if (((userlibChoice == 'n') || (userlibChoice == 'N')) && tookAxe == false){
         cout << "\nYou don't have an axe to even try and break the bookshelf, so you leave the town and the secrets it holds.";
         cout << "Ending 2 of 4";
+        return false;
     }
 }
 
+void hiddenPassage(){
+    cout << "You found this hidden area of the town it's odd but you still feel like you need to go further";
+}   
+
+void archive(){
+    cout << "beyond the tunnle is a room, it had gold arches all across it journals that were never finished there was this odd";
+    cout << "\nfeeling in this room. As though it held so much knowlegde that it was untouchable or maybe unfathonable.";
+}
+
 /*
-This is where you can look at different information like if you have the axe and the randome key from the house
-unfortunatly I could not implement this because I coulde't get it to work and get back to to where you were in 
+This is the menu it gives you options to see your inventory, progress, and you can 
+even leave the game or go back to it. 
+The veiw progress should show you where you have been in the world and clues obtained
+The veiw inventory will show you the items you have obtained 
 */
-bool menu(){
+bool menu(bool tookAxe, int randkey, const vector<string>& visitedLocation){
 
     int choice;
     bool menuRunning = true;
     bool returnToGame = true;
 
-    while (menuRunning = true){
+    while (menuRunning){
         cout << "-------------- Menu ----------------";
 
         cout << "\n1. View Inventory";
-        cout << "\n2. Viww Progress";
+        cout << "\n2. View Progress";
         cout << "\n3. Go Back to Game";
         cout << "\n4. Leave the Game";
         cout << "\nPlease enter a menu option: ";
@@ -199,22 +215,73 @@ bool menu(){
         if (choice == 1){
             cout << "------------ Inventory ------------";
             cout << "\nThe key is: " << randKey;
-            cout << "\nDid you pick up the axe: " << tookAxe;
+            cout << "\nDid you pick up the axe: ";
+            if (tookAxe == true){
+                cout << "Yes";
+            }else{
+                cout << "No";
+            }
+
         }else if (choice == 2){
             cout << "------------ Progress ------------";
-            for (int i = 0; i < visitedLocations.size(); i++){
-                cout << i + 1 << ". " << visitedLocations[i] << endl;
+            for (int i = 0; i < visitedLocation.size(); i++){
+                cout << i + 1 << ". " << visitedLocation[i] << endl;
             }
+
         }else if (choice == 3){
             menuRunning = false;
+
         }else if (choice == 4){
             returnToGame = false;
             menuRunning = false;
+        }else{
+            cout << "\nThat is invalid please try again";
         }
+    return returnToGame;
     }
 }
 
-bool alreadyVi
+bool loadRecords(string filename, vector<records>& record){
+    ifstream inputFile(filename);
+    string line;
+
+    if (!inputFile.is_open()){
+        cout << "Could not open the file.";
+        return false;
+    }
+
+    getline(inputFile, line);
+
+    while(getline(inputFile, line)) {
+        stringstream ss(line);
+        records newRecords;
+
+        getline(ss, newRecords.recordID, ',');
+        getline(ss, newRecords.location, ',');
+        getline(ss, newRecords.recordType, ',');
+        getline(ss, newRecords.description, ',');
+        getline(ss, newRecords.importance, ',');
+        record.push_back(newRecords);
+    }
+    inputFile.close();
+    return true;
+}
+
+void displayRecords(string location, const vector<records>& record){
+    bool foundRecord = false;
+    cout << "---------- Town Records ----------" << endl;
+    for (int i =0; i < record.size(); i++){
+        if (record[i].location == location) {
+            cout << "Record type: " << record[i].recordType << endl;
+            cout << "Description: " << record[i].description << endl;
+            cout << "Importance: " << record[i].importance << endl;
+            foundRecord = true;
+        }
+    }
+    if (foundRecord == false){
+        cout << "It's odd there are no records here...";
+    }
+}
 
 void theKing(){
     cout << "\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%@%@%%%%%%%%%%%%@%%@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%";

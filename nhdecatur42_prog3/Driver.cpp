@@ -15,7 +15,7 @@ using namespace std;
 
 int main (){
     string user;
-    char userInput;
+    int userInput;
     bool gameRunning = true;
     string currentLocation = "Town Square";
     stack<string> history;
@@ -38,21 +38,25 @@ int main (){
     town.addEdge("House", "Armory");
     town.addEdge("House", "Fountain");
     town.addEdge("Armory", "Fountain");
-    town.addEdge("Fountain", "Chaple");
-    town.addEdge("Chaple", "Library");
+    town.addEdge("Fountain", "Chapel");
+    town.addEdge("Chapel", "Library");
     town.addEdge("Library", "Crossroads");
 
     cin.ignore();
     cout << "Please input your username: ";
     getline (cin, user);
-    cout << "Type H for help if you run into problems";
     cout << "\nType Y to start or N to leave";
     cout << "\n\nWould you like to start: ";
     cin >> startEnd;
 
     vector<string> visitedLocation;
-    string currentLocation = "Town Square";
     visitedLocation.push_back(currentLocation);
+
+    vector<records> record;
+    if (loadRecords("Data/townRecords.csv", record) == false){
+        return 1;
+    }
+
 
     /* 
     Here is an overvew of this section: it brings you into a loop and depending on which where you choose to go it will move through the code
@@ -80,6 +84,7 @@ int main (){
                 cout << "\nCurrent location: " <<  currentLocation;
                 cout << "\n Where would you like to go next";
                 cout << "Type 0 to go back";
+                cout << "Type -1 to open menu";
 
                 for (int i = 0; i < options.size(); i++){
                     cout << "\n" << i + 1 << ". " << options[i];
@@ -96,20 +101,26 @@ int main (){
                     else {
                         cout << "There is nowhere to go back to.";
                     }
+                }else if (userInput == -1){
+                    if (menu(tookAxe, randKey, visitedLocation) == false){
+                        gameRunning = false;
+                    }
                 }
                 // this goes through all the options
                 else if (userInput >= 1 && userInput <= options.size()){
                     history.push(currentLocation);
                     currentLocation = options[userInput - 1];
+                    visitedLocation.push_back(currentLocation);
+                    displayRecords(currentLocation, record);
 
                     if (currentLocation == "House"){
-                        house();
+                        randKey = house();
                     }else if (currentLocation == "Armory"){
                         armory();
                     }else if (currentLocation == "Fountain"){
                         fountain();
                     }else if (currentLocation == "Chapel"){
-                        chaple(randKey);
+                        chapel(randKey);
                     }else if (currentLocation == "Library"){
                         library(tookAxe);
                     }else if (currentLocation == "Crossroads"){
@@ -122,165 +133,10 @@ int main (){
                 }
             }
 
-            /*
-            //////////////// The House ///////////////////////////////
-            if ((userInput == 'a') || (userInput == 'A')){
-                house();
-                cout << "\nWhere would you like to go next? " << "\na: The armory\nb: The fountain\n";
-                cin >> userInput;
-                //////////////////// house -> Armory //////////////////////////////
-
-                if ((userInput == 'a') || (userInput == 'A')){
-                    armory();
-                    cout << "\nWhere would you like to go next? " << "\na: fountain\n";
-                    cin >> userInput;
-                    /////////////////////// house -> armory -> fountain /////////////////////////////
-                    if ((userInput == 'a') || (userInput == 'A')){
-                        fountain();
-                        cout << "\nWhere would you like to go next? " << "\na: The chaple\n";
-                        cin >> userInput;
-
-                        if ((userInput == 'h') || (userInput == 'H')){
-                        help();
-                        }
-                        //////////////// house -> armory -> fountain -> chapple /////////////
-                        if ((userInput == 'a') || (userInput == 'A')){
-                            chaple();
-                            break;
-                        } 
-                    }  
-                }
-                   
-                //////////////////// house -> fountain ////////////////////////////
-                else if ((userInput == 'b') || userInput == 'B'){
-                    fountain();
-                    cout << "\nWhere would you like to go next?" << "\na: The armory\nb: The Chapple\n";
-                    cin >> userInput;
-                    /////////////// house -> fountain -> armory //////////////////////
-                    if ((userInput == 'a') || (userInput == 'A')){
-                        armory();
-                        cout << "\nWhere would you like to go next?" << "\na: The chaple\n";
-                        cin >> userInput;
-                        ///////////// house -> fountain -> armory -> chapple //////////////////////
-                        if ((userInput == 'a') || (userInput == 'A')){
-                            chaple();
-                            break;
-                        }
-                    }
-                    //////////////////// house -> fountain -> chaple ///////////////////////
-                    else if ((userInput == 'b') || (userInput == 'B')){
-                        chaple();
-                    } 
-                } 
-            }
-            
-
-            //////////////// The Armory ////////////////////////////
-            else if ((userInput == 'b') || (userInput == 'B')){
-                armory();
-                cout << "\nWhere would you like to go next?" << "\na: The house\nb: The fountain\n";
-                cin >> userInput;
-                ///////////////// armory -> house ///////////
-                if ((userInput == 'a') || userInput == 'A'){
-                    house();
-                    cout << "\nWhere would you like to go next?" << "\na: The fountain\n";
-                    cin >> userInput;
-                    ////////////// armory -> house -> fountain ///////////////
-                    if ((userInput == 'a') || (userInput == 'A')){
-                        fountain();
-                        cout << "\nWhere would you like to go next?" << "\na: the chapple\n";
-                        cin >> userInput;
-                        /////////////// armory -> house -> fountain -> chaple ///////////////
-                        if ((userInput == 'a') || (userInput == 'A')){
-                            chaple();
-                            break;
-                        }    
-                    }
-                }
-                
-                /////////////// armory -> fountain ////////////////////
-                else if ((userInput == 'b') || (userInput == 'B')){
-                    fountain();
-                    cout << "\nWhere would you like to go next?" << "\na: house\nb: chapple\n";
-                    cin >> userInput;
-                    ///////////// armory -> fountain -> house ///////////
-                    if ((userInput == 'a') || (userInput == 'A')){
-                        house();
-                        cout << "\nWhere would you like to go next?" << "\na: chapple\n";
-                        cin >> userInput;
-                        ///////////// armory -> fountain -> house -> chapple ///////////
-                        if ((userInput == 'a') || (userInput == 'A')){
-                            chaple();
-                            break;
-                        }
-                        
-                    }
-                    ///////////// armory -> fountain -> chaple //////////////
-                    else if ((userInput == 'b') || (userInput == 'B')){
-                        chaple();
-                    }
-                }
-            }
-            
-
-            /////////////// The Fountain //////////////////////////////////////
-            else if ((userInput == 'c') || (userInput == 'C')){
-                fountain();
-                cout << "\nWhere would you like to go next?" << "\na: The house\nb: The armory\nc: The chapple\n";
-                cin >> userInput;
-                //////////// fountain -> house ///////////////////
-                if ((userInput == 'a') || (userInput == 'A')){
-                    house();
-                    cout << "\nWhere would you like to go next?" << "\na: aromory\nb: The chapple\n";
-                    cin >> userInput;
-                    ///////////// fountain -> house -> armory ///////////////
-                    if ((userInput == 'a') || (userInput == 'A')){
-                        armory();
-                        cout << "\nWhere would you like to go next?" << "\na: The chapple\n";
-                        //////////////// fountain -> house -> armory -> chapple /////////
-                        if ((userInput == 'a') || (userInput == 'A')){
-                            chaple();
-                            break;
-                        } 
-                    }
-                    //////////// fountain -> house -> chapple ///////////////
-                    else if ((userInput == 'b') || (userInput == 'B')){
-                        chaple();
-                        break;
-                    }
-                }
-                
-                //////////// fountain -> armory /////////////
-                else if ((userInput == 'b') || (userInput == 'B')){
-                    armory();
-                    cout << "\nWhere would you like to go next?" << "\na: The house\nb: The chapple\n";
-                    ///////// fountain -> armory - > house ////////////////
-                    if ((userInput == 'a') || (userInput == 'A')){
-                        house();
-                        cout << "\nWhere would you like to go next?" << "\na: The chapple\n";
-                        ///////// fountain -> armory - > house -> chapple ////////////////
-                        if ((userInput == 'a') || (userInput == 'A')){
-                            chaple();
-                            break;
-                        }
-                    }
-                    ////////// fountain -> armory -> chapple ///////////////////
-                    else if ((userInput == 'b') || (userInput == 'B')){
-                        chaple();
-                    }
-                }
-                ////////// fountain -> chapple //////////////
-                else if ((userInput == 'c') || (userInput == 'C')){
-                    chaple();
-                    break;
-                }
-            
-            }
-        */
-
-        }else ((userInput == 'b') || (userInput == 'B'));
+        }else if ((userInput == 'b') || (userInput == 'B')){
             leave();
-            break;
+            gameRunning = false;
+        }  
         
 
     }while ((startEnd == 'Y') || (startEnd == 'y'));
